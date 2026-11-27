@@ -1,0 +1,107 @@
+---
+interface Props {
+  showTitle?: boolean;
+}
+
+const { showTitle = true } = Astro.props;
+---
+
+<section class="bg-white py-24 sm:py-32 px-6 sm:px-12 lg:px-20" id="services">
+  <div class="max-w-7xl mx-auto">
+    {showTitle && (
+      <div class="mb-16">
+        <h2 class="text-3xl sm:text-4xl font-extrabold tracking-tight text-neutral-900 font-display">
+          What we do
+        </h2>
+      </div>
+    )}
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-12">
+      <!-- Left Column -->
+      <div class="space-y-8 lg:space-y-12">
+        <!-- Card 1 -->
+        <a
+          href="/services/web-development"
+          class="block bg-[#0c0c0c] text-white p-10 sm:p-12 hover:bg-black transition duration-300 border border-neutral-800 group shadow-xl"
+        >
+          <div class="mb-14">
+            <svg class="w-10 h-10 text-white group-hover:text-[#1860ec] transition" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 8V4h4M20 8V4h-4M4 16v4h4M20 16v4h-4" />
+            </svg>
+          </div>
+          <div>
+            <h3 class="text-2xl sm:text-3xl font-bold tracking-tight text-white mb-3 group-hover:text-neutral-100 transition">
+              Web & Mobile Development
+            </h3>
+            <p class="text-neutral-400 text-sm sm:text-base leading-relaxed">
+              We craft beautiful, high-quality, custom-designed websites, responsive stores, and mobile experiences tailored to your business goals.
+            </p>
+          </div>
+        </a>
+
+        <!-- Card 3 -->
+        <a
+          href="/services/web-development"
+          class="block bg-[#0c0c0c] text-white p-10 sm:p-12 hover:bg-black transition duration-300 border border-neutral-800 group shadow-xl"
+        >
+          <div class="mb-14">
+            <svg class="w-10 h-10 text-white group-hover:text-[#1860ec] transition" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 9h16M4 15h16M9 4v16M15 4v16" />
+            </svg>
+          </div>
+          <div>
+            <h3 class="text-2xl sm:text-3xl font-bold tracking-tight text-white mb-3 group-hover:text-neutral-100 transition">
+              Custom Web Applications
+            </h3>
+            <p class="text-neutral-400 text-sm sm:text-base leading-relaxed">
+              Scalable web-based systems, portal architectures, and tools designed to streamline operations and engage users.
+            </p>
+          </div>
+        </a>
+      </div>
+
+      <!-- Right Column (Offset down matching Launch style) -->
+      <div class="space-y-8 lg:space-y-12 md:mt-20">
+        <!-- Card 2 -->
+        <a
+          href="/services/e-commerce"
+          class="block bg-[#0c0c0c] text-white p-10 sm:p-12 hover:bg-black transition duration-300 border border-neutral-800 group shadow-xl"
+        >
+          <div class="mb-14">
+            <svg class="w-10 h-10 text-white group-hover:text-[#1860ec] transition" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M8 4H4v16h4M16 4h4v16h-4" />
+            </svg>
+          </div>
+          <div>
+            <h3 class="text-2xl sm:text-3xl font-bold tracking-tight text-white mb-3 group-hover:text-neutral-100 transition">
+              E-Commerce Platforms
+            </h3>
+            <p class="text-neutral-400 text-sm sm:text-base leading-relaxed">
+              At the forefront of modern digital commerce: modern design, fast checkout flows, and data-driven storefronts built for conversion.
+            </p>
+          </div>
+        </a>
+
+        <!-- Card 4 -->
+        <a
+          href="/services/web-development"
+          class="block bg-[#0c0c0c] text-white p-10 sm:p-12 hover:bg-black transition duration-300 border border-neutral-800 group shadow-xl"
+        >
+          <div class="mb-14">
+            <svg class="w-10 h-10 text-white group-hover:text-[#1860ec] transition" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M5 19L19 5M19 5H9M19 5v10" />
+            </svg>
+          </div>
+          <div>
+            <h3 class="text-2xl sm:text-3xl font-bold tracking-tight text-white mb-3 group-hover:text-neutral-100 transition">
+              Performance, SEO & Security
+            </h3>
+            <p class="text-neutral-400 text-sm sm:text-base leading-relaxed">
+              SSL 256-bit encryption, Google search engine optimization, speed acceleration, and continuous managed support.
+            </p>
+          </div>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>

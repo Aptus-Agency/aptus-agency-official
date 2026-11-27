@@ -1,59 +1,152 @@
 ---
 import BaseHead from '../components/BaseHead.astro';
-import Footer from '../components/Footer.astro';
 import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import ClientLogos from '../components/ClientLogos.astro';
+import ServiceCards from '../components/ServiceCards.astro';
+import LatestThinking from '../components/LatestThinking.astro';
+import LetsTalkCTA from '../components/LetsTalkCTA.astro';
 import { SITE_DESCRIPTION, SITE_TITLE } from '../consts';
 ---
 
 <!doctype html>
 <html lang="en">
-	<head>
-		<BaseHead title={SITE_TITLE} description={SITE_DESCRIPTION} />
-	</head>
-	<body>
-		<Header />
-		<main>
-			<h1>🧑‍🚀 Hello, Astronaut!</h1>
-			<p>
-				Welcome to the official <a href="https://astro.build/">Astro</a> blog starter template. This
-				template serves as a lightweight, minimally-styled starting point for anyone looking to
-				build a personal website, blog, or portfolio with Astro.
-			</p>
-			<p>
-				This template comes with a few integrations already configured in your{' '}
-				<code>astro.config.mjs</code> file. You can customize your setup with{' '}
-				<a href="https://astro.build/integrations">Astro Integrations</a> to add tools like
-				Tailwind, React, or Vue to your project.
-			</p>
-			<p>Here are a few ideas on how to get started with the template:</p>
-			<ul>
-				<li>
-					Edit this page in <code>src/pages/index.astro</code>
-				</li>
-				<li>
-					Edit the site header items in <code>src/components/Header.astro</code>
-				</li>
-				<li>
-					Add your name to the footer in <code>src/components/Footer.astro</code>
-				</li>
-				<li>
-					Check out the included blog posts in <code>src/content/blog/</code>
-				</li>
-				<li>
-					Customize the blog post page layout in <code>src/layouts/BlogPost.astro</code>
-				</li>
-			</ul>
-			<p>
-				Have fun! If you get stuck, remember to{' '}
-				<a href="https://docs.astro.build/">read the docs</a> or{' '}
-				<a href="https://astro.build/chat">join us on Discord</a> to ask questions.
-			</p>
-			<p>
-				Looking for a blog template with a bit more personality? Check out{' '}
-				<a href="https://github.com/Charca/astro-blog-template">astro-blog-template</a> by{' '}
-				<a href="https://twitter.com/Charca">Maxi Ferreira</a>.
-			</p>
-		</main>
-		<Footer />
-	</body>
+  <head>
+    <BaseHead title={SITE_TITLE} description={SITE_DESCRIPTION} />
+  </head>
+  <body class="bg-white text-neutral-900">
+    <Header />
+
+    <!-- Hero Section (Launch style) -->
+    <section class="relative h-[88vh] min-h-[620px] bg-black flex flex-col justify-end overflow-hidden">
+      <!-- Background Video without Dark Overlay -->
+      <div class="absolute inset-0 z-0 overflow-hidden">
+        <video
+          autoplay
+          loop
+          muted
+          playsinline
+          poster="/images/hero-poster.jpg"
+          class="w-full h-full object-cover"
+        >
+          <source src="/videos/hero-circuit.mp4" type="video/mp4" />
+        </video>
+      </div>
+
+      <!-- Hero Headline (Bottom Left) -->
+      <div class="relative z-10 max-w-7xl mx-auto px-6 sm:px-12 lg:px-20 pb-16 sm:pb-24 w-full">
+        <div class="max-w-3xl drop-shadow-md">
+          <h1 class="text-4xl sm:text-6xl md:text-7xl font-extrabold text-white tracking-tight leading-[1.08] font-display">
+            Launch what’s next.
+          </h1>
+          <p class="mt-5 text-lg sm:text-xl text-neutral-100 max-w-xl font-normal leading-relaxed drop-shadow-sm">
+            We craft conversion-focused websites, e-commerce stores, and digital platforms that accelerate growth for ambitious brands.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Manifesto / Statement Section -->
+    <section class="py-24 sm:py-36 px-6 sm:px-12 lg:px-20 bg-white">
+      <div class="max-w-4xl mx-auto text-center">
+        <h2 class="text-2xl sm:text-4xl md:text-5xl font-extrabold tracking-tight text-neutral-950 leading-[1.2] font-display">
+          We help leading organizations deliver world-class products, experiences and strategies that unlock new opportunities.
+        </h2>
+      </div>
+    </section>
+
+    <!-- Featured Work ("The latest from Aptus") -->
+    <section class="pb-24 sm:pb-32 px-6 sm:px-12 lg:px-20 bg-white" id="work">
+      <div class="max-w-7xl mx-auto">
+        <div class="mb-12">
+          <h2 class="text-3xl sm:text-4xl font-extrabold tracking-tight text-neutral-950 font-display">
+            The latest from Aptus
+          </h2>
+        </div>
+
+        <div class="space-y-12">
+          <!-- Hero Case Study Card -->
+          <a href="/services/e-commerce" class="group block">
+            <div class="relative aspect-[16/9] md:aspect-[21/10] w-full bg-neutral-900 overflow-hidden rounded-none shadow-md mb-6">
+              <img
+                src="/images/mrembo-home.png"
+                alt="Mrembo Mart E-Commerce"
+                class="w-full h-full object-cover object-top transition duration-700 ease-out group-hover:scale-102"
+              />
+              <div class="absolute inset-0 bg-black/10 group-hover:bg-transparent transition duration-300"></div>
+            </div>
+            <div class="max-w-3xl">
+              <span class="text-xs font-bold uppercase tracking-wider text-neutral-500 block mb-2">
+                E-Commerce Platform
+              </span>
+              <h3 class="text-2xl sm:text-3xl font-extrabold text-neutral-950 group-hover:text-[#1860ec] transition leading-snug mb-2 font-display">
+                Elevating modern online commerce for Mrembo Mart
+              </h3>
+              <p class="text-neutral-600 text-sm sm:text-base leading-relaxed">
+                Building a robust, conversion-focused online shopping destination with seamless checkout and scalable infrastructure.
+              </p>
+            </div>
+          </a>
+
+          <!-- 2-Column Case Studies -->
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-10 lg:gap-14 pt-6">
+            <!-- Project 1 -->
+            <a href="/services/web-development" class="group block">
+              <div class="relative aspect-[16/10] w-full bg-neutral-100 overflow-hidden mb-5 rounded-none shadow-sm">
+                <img
+                  src="/images/code.jpg"
+                  alt="Custom Web Development"
+                  class="w-full h-full object-cover transition duration-700 ease-out group-hover:scale-102"
+                />
+              </div>
+              <span class="text-xs font-bold uppercase tracking-wider text-neutral-500 block mb-2">
+                Web Development
+              </span>
+              <h3 class="text-xl sm:text-2xl font-bold text-neutral-950 group-hover:text-[#1860ec] transition leading-snug mb-2 font-display">
+                Custom web application & booking platform for Safe Tattoos
+              </h3>
+              <p class="text-neutral-600 text-sm leading-relaxed">
+                A modern digital showcase and streamlined appointment booking system built to elevate brand visibility.
+              </p>
+            </a>
+
+            <!-- Project 2 -->
+            <a href="/services/web-development" class="group block">
+              <div class="relative aspect-[16/10] w-full bg-neutral-100 overflow-hidden mb-5 rounded-none shadow-sm">
+                <img
+                  src="/images/workman.jpg"
+                  alt="Enterprise Digital Platforms"
+                  class="w-full h-full object-cover transition duration-700 ease-out group-hover:scale-102"
+                />
+              </div>
+              <span class="text-xs font-bold uppercase tracking-wider text-neutral-500 block mb-2">
+                Enterprise Solutions
+              </span>
+              <h3 class="text-xl sm:text-2xl font-bold text-neutral-950 group-hover:text-[#1860ec] transition leading-snug mb-2 font-display">
+                Delivering high-performance digital tools for growing teams
+              </h3>
+              <p class="text-neutral-600 text-sm leading-relaxed">
+                Robust architectures, SSL encryption, and high-speed delivery powering business operations.
+              </p>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Client Logos Strip -->
+    <ClientLogos />
+
+    <!-- "What we do" Services Grid -->
+    <ServiceCards />
+
+    <!-- "Our latest thinking" Blog Insights -->
+    <LatestThinking />
+
+    <!-- "Let's talk." CTA -->
+    <LetsTalkCTA />
+
+    <!-- Footer -->
+    <Footer />
+  </body>
 </html>

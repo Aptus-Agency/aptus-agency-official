@@ -1,0 +1,27 @@
+---
+const clients = [
+  { name: "Linus Tats", src: "/images/clients/linus.png" },
+  { name: "Safe Tattoos", src: "/images/clients/safe-tattoos-logo.jpg" },
+  { name: "Afriven", src: "/images/clients/afriven.png" },
+  { name: "Footprint", src: "/images/clients/footprint-logo.png" },
+  { name: "Oluadepe", src: "/images/clients/oluadepe.jpg" },
+  { name: "Mrembo Mart", src: "/images/mrembo-logo.png" },
+];
+---
+
+<section class="bg-[#f6f4ef] py-16 px-6 sm:px-12 lg:px-20 border-y border-neutral-200">
+  <div class="max-w-7xl mx-auto">
+    <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-6 items-center">
+      {clients.map((client) => (
+        <div class="bg-white/80 rounded-md p-6 h-28 flex items-center justify-center border border-neutral-200/60 shadow-xs hover:border-neutral-400 transition">
+          <img
+            src={client.src}
+            alt={client.name}
+            class="max-h-14 max-w-full object-contain filter grayscale contrast-125 opacity-80 hover:opacity-100 hover:grayscale-0 transition duration-300"
+            loading="lazy"
+          />
+        </div>
+      ))}
+    </div>
+  </div>
+</section>

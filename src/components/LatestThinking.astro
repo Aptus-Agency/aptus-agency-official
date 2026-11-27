@@ -1,0 +1,79 @@
+---
+import { getCollection } from 'astro:content';
+
+const posts = (await getCollection('blog'))
+  .sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf())
+  .slice(0, 3);
+
+const cardBanners = [
+  { bg: 'bg-[#fbbf24]', accent: '#f59e0b', tag: 'Web Architecture' },
+  { bg: 'bg-[#f43f5e]', accent: '#e11d48', tag: 'E-Commerce' },
+  { bg: 'bg-[#2563eb]', accent: '#1d4ed8', tag: 'Design Systems' },
+];
+---
+
+<section class="bg-white py-24 sm:py-32 px-6 sm:px-12 lg:px-20 border-t border-neutral-100">
+  <div class="max-w-7xl mx-auto">
+    <div class="mb-14">
+      <h2 class="text-3xl sm:text-4xl font-extrabold tracking-tight text-neutral-900 font-display">
+        Our latest thinking
+      </h2>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+      {posts.map((post, index) => {
+        const banner = cardBanners[index % cardBanners.length];
+        const dateStr = post.data.pubDate.toLocaleDateString('en-US', {
+          month: 'short',
+          day: 'numeric',
+          year: 'numeric',
+        });
+
+        return (
+          <a href={`/blog/${post.id}/`} class="group block">
+            <!-- Launch-style Color Block Banner -->
+            <div class={`w-full aspect-[16/10] ${banner.bg} rounded-none p-6 flex items-center justify-center relative overflow-hidden mb-5 transition duration-300 group-hover:opacity-95`}>
+              <!-- Geometric decorative shape inspired by Launch -->
+              <div class="w-32 h-32 bg-white/20 backdrop-blur-xs rounded-sm transform -rotate-6 transition duration-500 group-hover:scale-105 group-hover:rotate-0 flex items-center justify-center">
+                <span class="text-white/80 font-black text-3xl font-display uppercase tracking-widest">
+                  A{index + 1}
+                </span>
+              </div>
+            </div>
+
+            <!-- Meta info -->
+            <div class="text-xs font-semibold text-neutral-500 mb-2 flex items-center gap-2">
+              <span>{banner.tag}</span>
+              <span>•</span>
+              <time datetime={post.data.pubDate.toISOString()}>{dateStr}</time>
+            </div>
+
+            <!-- Title -->
+            <h3 class="text-lg sm:text-xl font-bold text-neutral-950 group-hover:text-[#1860ec] transition leading-snug mb-3">
+              {post.data.title}
+            </h3>
+
+            <!-- Source / Author badge -->
+            <div class="flex items-center gap-2 mt-4 text-xs font-semibold text-neutral-600">
+              <span class="w-5 h-5 rounded-full bg-[#1860ec] text-white flex items-center justify-center font-bold text-[10px]">
+                A
+              </span>
+              <span>Aptus Insights</span>
+            </div>
+          </a>
+        );
+      })}
+    </div>
+
+    <!-- Bottom link -->
+    <div class="mt-14">
+      <a
+        href="/blog"
+        class="inline-flex items-center gap-2 text-base font-bold text-[#1860ec] hover:text-blue-700 transition group"
+      >
+        <span>Discover more insights</span>
+        <span class="text-lg transform group-hover:translate-x-1.5 transition-transform">→</span>
+      </a>
+    </div>
+  </div>
+</section>

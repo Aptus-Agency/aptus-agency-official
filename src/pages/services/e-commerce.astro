@@ -1,0 +1,161 @@
+---
+import BaseHead from '../../components/BaseHead.astro';
+import Header from '../../components/Header.astro';
+import Footer from '../../components/Footer.astro';
+import LetsTalkCTA from '../../components/LetsTalkCTA.astro';
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <BaseHead
+      title="E-Commerce Development - Aptus Agency"
+      description="Modern e-commerce development with focus on conversion, fast checkout, and scalable store infrastructure."
+    />
+  </head>
+  <body class="bg-white text-neutral-900">
+    <Header />
+
+    <!-- Dark Hero with Breadcrumb (Launch style) -->
+    <section class="bg-black text-white pt-36 pb-20 px-6 sm:px-12 lg:px-20 border-b border-neutral-900">
+      <div class="max-w-7xl mx-auto">
+        <!-- Breadcrumb -->
+        <nav class="flex items-center gap-2 text-xs font-bold uppercase tracking-wider mb-8">
+          <a href="/services" class="text-[#1860ec] hover:underline">Services</a>
+          <span class="text-neutral-500">›</span>
+          <span class="text-neutral-300">E-Commerce</span>
+        </nav>
+
+        <h1 class="text-4xl sm:text-6xl md:text-7xl font-extrabold tracking-tight font-display mb-14 max-w-4xl">
+          Scale with a frictionless commerce foundation.
+        </h1>
+
+        <!-- Feature Showcase Card -->
+        <div class="bg-[#121212] border border-neutral-800 p-8 sm:p-12 grid grid-cols-1 lg:grid-cols-2 gap-10 items-center">
+          <div class="aspect-[16/10] bg-neutral-900 overflow-hidden shadow-md">
+            <img
+              src="/images/mrembo-home.png"
+              alt="Mrembo Mart E-Commerce Storefront"
+              class="w-full h-full object-cover object-top"
+            />
+          </div>
+          <div class="space-y-6">
+            <h2 class="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-white leading-snug font-display">
+              We transformed the digital store experience for Mrembo Mart.
+            </h2>
+            <p class="text-neutral-400 text-sm sm:text-base leading-relaxed">
+              Beginning with extensive customer research, Aptus created a modern, easy-to-use storefront with rapid search, intuitive checkout, and high conversion rates.
+            </p>
+            <div>
+              <a
+                href="https://mrembomart.com"
+                target="_blank"
+                rel="noreferrer"
+                class="inline-block px-6 py-3 bg-[#1860ec] text-white text-xs font-bold uppercase tracking-wider hover:bg-blue-600 transition"
+              >
+                Visit live store →
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Intro Statement -->
+    <section class="py-24 sm:py-36 px-6 sm:px-12 lg:px-20 bg-white">
+      <div class="max-w-4xl mx-auto text-center">
+        <h2 class="text-2xl sm:text-4xl md:text-5xl font-extrabold tracking-tight text-neutral-950 leading-[1.25] font-display">
+          We are at the forefront of modern e-commerce development with data-driven and scalable storefronts ready for conversion.
+        </h2>
+      </div>
+    </section>
+
+    <!-- Capabilities Grid -->
+    <section class="pb-24 sm:pb-32 px-6 sm:px-12 lg:px-20 bg-white">
+      <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-8">
+        <!-- Card 1 -->
+        <div class="bg-[#fbf4ee] p-10 sm:p-12 border border-neutral-200">
+          <div class="w-12 h-12 bg-[#1860ec] text-white flex items-center justify-center mb-8">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z" />
+            </svg>
+          </div>
+          <span class="text-xs font-bold uppercase tracking-wider text-neutral-400 block mb-2">Commerce Platforms</span>
+          <h3 class="text-2xl sm:text-3xl font-bold text-neutral-950 mb-4 font-display">
+            Custom E-Commerce Development
+          </h3>
+          <p class="text-neutral-600 text-sm sm:text-base leading-relaxed">
+            We provide full-lifecycle planning, designing, developing, and platform migrations to delight customers and maximize average order value.
+          </p>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="bg-[#fbf4ee] p-10 sm:p-12 border border-neutral-200">
+          <div class="w-12 h-12 bg-[#1860ec] text-white flex items-center justify-center mb-8">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z" />
+            </svg>
+          </div>
+          <span class="text-xs font-bold uppercase tracking-wider text-neutral-400 block mb-2">Growth & Infrastructure</span>
+          <h3 class="text-2xl sm:text-3xl font-bold text-neutral-950 mb-4 font-display">
+            Ongoing Commerce Managed Services
+          </h3>
+          <p class="text-neutral-600 text-sm sm:text-base leading-relaxed">
+            Continuous technical support to manage, maintain, optimize, and scale your digital storefront so your team can focus on expanding products and fulfillment.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Consultation Banner -->
+    <section class="px-6 sm:px-12 lg:px-20 py-16 bg-white">
+      <div class="max-w-7xl mx-auto bg-[#1860ec] text-white p-10 sm:p-16 grid grid-cols-1 lg:grid-cols-3 gap-10 items-center shadow-xl">
+        <div class="lg:col-span-2 space-y-4">
+          <h2 class="text-3xl sm:text-4xl font-extrabold tracking-tight font-display">
+            Ready to build or scale your online storefront?
+          </h2>
+          <p class="text-blue-100 text-base sm:text-lg max-w-xl">
+            Book a 30-minute discovery call with our e-commerce engineering team.
+          </p>
+        </div>
+        <div class="lg:text-right">
+          <a
+            href="https://calendly.com/aaptus/schedule"
+            target="_blank"
+            rel="noreferrer"
+            class="inline-block px-8 py-4 bg-black text-white text-sm font-bold uppercase tracking-wider hover:bg-neutral-900 transition shadow-lg"
+          >
+            Book a 30-min call
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- "Our other services" Bar -->
+    <section class="bg-[#0b0b0b] text-white py-16 px-6 sm:px-12 lg:px-20 border-t border-neutral-900">
+      <div class="max-w-7xl mx-auto">
+        <h3 class="text-xs font-bold uppercase tracking-wider text-neutral-400 mb-8">Our other services</h3>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <a href="/services/web-development" class="bg-[#141414] p-6 border border-neutral-800 hover:border-neutral-600 flex items-center justify-between group transition">
+            <span class="text-base font-bold text-neutral-200 group-hover:text-white">Web Development</span>
+            <span class="text-[#1860ec] text-xl group-hover:translate-x-1 transition-transform">→</span>
+          </a>
+          <a href="/services" class="bg-[#141414] p-6 border border-neutral-800 hover:border-neutral-600 flex items-center justify-between group transition">
+            <span class="text-base font-bold text-neutral-200 group-hover:text-white">Mobile Applications</span>
+            <span class="text-[#1860ec] text-xl group-hover:translate-x-1 transition-transform">→</span>
+          </a>
+          <a href="/services" class="bg-[#141414] p-6 border border-neutral-800 hover:border-neutral-600 flex items-center justify-between group transition">
+            <span class="text-base font-bold text-neutral-200 group-hover:text-white">Performance & Maintenance</span>
+            <span class="text-[#1860ec] text-xl group-hover:translate-x-1 transition-transform">→</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- "Let's talk." CTA -->
+    <LetsTalkCTA headline="Let’s talk." subhead="Start scaling your online revenue today." />
+
+    <!-- Footer -->
+    <Footer />
+  </body>
+</html>

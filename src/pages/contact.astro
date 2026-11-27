@@ -1,0 +1,231 @@
+---
+import BaseHead from '../components/BaseHead.astro';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <BaseHead
+      title="Contact Us - Aptus Agency"
+      description="Let's talk. Contact Aptus Agency for web development, e-commerce, and digital platform inquiries."
+    />
+  </head>
+  <body class="bg-white text-neutral-900">
+    <Header />
+
+    <!-- Dark Hero (Launch style) -->
+    <section class="bg-black text-white pt-40 pb-20 px-6 sm:px-12 lg:px-20 border-b border-neutral-900">
+      <div class="max-w-7xl mx-auto">
+        <h1 class="text-5xl sm:text-7xl md:text-8xl font-extrabold tracking-tight font-display">
+          Let’s talk.
+        </h1>
+      </div>
+    </section>
+
+    <!-- Form Section (Launch style) -->
+    <section class="py-20 sm:py-28 px-6 sm:px-12 lg:px-20 bg-white">
+      <div class="max-w-3xl mx-auto">
+        <!-- Lead text -->
+        <p class="text-base sm:text-lg text-neutral-700 font-medium mb-4">
+          Want to work together, or just have a question? Let us know how we can help you with your challenges or ideas.
+        </p>
+
+        <!-- Calendly link -->
+        <div class="mb-12">
+          <a
+            href="https://calendly.com/aaptus/schedule"
+            target="_blank"
+            rel="noreferrer"
+            class="text-base sm:text-lg font-bold text-[#1860ec] hover:underline inline-flex items-center gap-1.5"
+          >
+            <span>Looking for a quick call? Book a 30-min call</span>
+            <span>→</span>
+          </a>
+        </div>
+
+        <!-- Form with Launch-style beige input styling -->
+        <form class="space-y-6" action="mailto:info@aptusagency.com" method="post" enctype="text/plain">
+          <!-- First & Last Name -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+            <div>
+              <label for="first-name" class="block text-xs font-bold uppercase tracking-wider text-neutral-700 mb-2">
+                First name *
+              </label>
+              <input
+                type="text"
+                id="first-name"
+                name="firstName"
+                placeholder="First Name"
+                required
+                class="w-full bg-[#f4efe8] border-none px-4 py-3.5 text-sm text-neutral-900 placeholder-neutral-400 focus:outline-none focus:ring-2 focus:ring-[#1860ec] rounded-none"
+              />
+            </div>
+            <div>
+              <label for="last-name" class="block text-xs font-bold uppercase tracking-wider text-neutral-700 mb-2">
+                Last Name *
+              </label>
+              <input
+                type="text"
+                id="last-name"
+                name="lastName"
+                placeholder="Last name"
+                required
+                class="w-full bg-[#f4efe8] border-none px-4 py-3.5 text-sm text-neutral-900 placeholder-neutral-400 focus:outline-none focus:ring-2 focus:ring-[#1860ec] rounded-none"
+              />
+            </div>
+          </div>
+
+          <!-- Organization -->
+          <div>
+            <label for="org" class="block text-xs font-bold uppercase tracking-wider text-neutral-700 mb-2">
+              Organization
+            </label>
+            <input
+              type="text"
+              id="org"
+              name="organization"
+              placeholder="Company name"
+              class="w-full bg-[#f4efe8] border-none px-4 py-3.5 text-sm text-neutral-900 placeholder-neutral-400 focus:outline-none focus:ring-2 focus:ring-[#1860ec] rounded-none"
+            />
+          </div>
+
+          <!-- Job Title -->
+          <div>
+            <label for="job-title" class="block text-xs font-bold uppercase tracking-wider text-neutral-700 mb-2">
+              Job title
+            </label>
+            <input
+              type="text"
+              id="job-title"
+              name="jobTitle"
+              placeholder="Title"
+              class="w-full bg-[#f4efe8] border-none px-4 py-3.5 text-sm text-neutral-900 placeholder-neutral-400 focus:outline-none focus:ring-2 focus:ring-[#1860ec] rounded-none"
+            />
+          </div>
+
+          <!-- Phone Number -->
+          <div>
+            <label for="phone" class="block text-xs font-bold uppercase tracking-wider text-neutral-700 mb-2">
+              Phone number
+            </label>
+            <input
+              type="tel"
+              id="phone"
+              name="phone"
+              placeholder="+256 788 300 819"
+              class="w-full bg-[#f4efe8] border-none px-4 py-3.5 text-sm text-neutral-900 placeholder-neutral-400 focus:outline-none focus:ring-2 focus:ring-[#1860ec] rounded-none"
+            />
+          </div>
+
+          <!-- Email Address -->
+          <div>
+            <label for="email" class="block text-xs font-bold uppercase tracking-wider text-neutral-700 mb-2">
+              Email address *
+            </label>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              placeholder="Email address"
+              required
+              class="w-full bg-[#f4efe8] border-none px-4 py-3.5 text-sm text-neutral-900 placeholder-neutral-400 focus:outline-none focus:ring-2 focus:ring-[#1860ec] rounded-none"
+            />
+          </div>
+
+          <!-- Where are you located -->
+          <div>
+            <label for="location" class="block text-xs font-bold uppercase tracking-wider text-neutral-700 mb-2">
+              Where are you located?
+            </label>
+            <input
+              type="text"
+              id="location"
+              name="location"
+              placeholder="City, Country"
+              class="w-full bg-[#f4efe8] border-none px-4 py-3.5 text-sm text-neutral-900 placeholder-neutral-400 focus:outline-none focus:ring-2 focus:ring-[#1860ec] rounded-none"
+            />
+          </div>
+
+          <!-- How can we help? -->
+          <div>
+            <label for="message" class="block text-xs font-bold uppercase tracking-wider text-neutral-700 mb-2">
+              How can we help? *
+            </label>
+            <textarea
+              id="message"
+              name="message"
+              rows="5"
+              placeholder="Tell us about your project, timeline, or objectives..."
+              required
+              class="w-full bg-[#f4efe8] border-none px-4 py-3.5 text-sm text-neutral-900 placeholder-neutral-400 focus:outline-none focus:ring-2 focus:ring-[#1860ec] rounded-none"
+            ></textarea>
+          </div>
+
+          <!-- Submit Button (Launch blue pill) -->
+          <div class="pt-2">
+            <button
+              type="submit"
+              class="px-8 py-3 bg-[#1860ec] text-white text-sm font-bold rounded-full hover:bg-blue-600 transition shadow-md"
+            >
+              Send
+            </button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- Locations Section (Launch style) -->
+    <section class="py-24 sm:py-32 px-6 sm:px-12 lg:px-20 bg-white border-t border-neutral-100">
+      <div class="max-w-7xl mx-auto space-y-16">
+        <div class="max-w-3xl">
+          <h2 class="text-2xl sm:text-4xl font-extrabold tracking-tight text-neutral-950 font-display leading-snug">
+            We work all over the world, with spaces where we build tech, meet clients and create growth.
+          </h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-10">
+          <!-- Location 1 -->
+          <div class="space-y-4">
+            <div>
+              <h3 class="text-base font-bold text-neutral-950">Kampala, Uganda</h3>
+              <p class="text-sm text-neutral-500">Plot 12, Kampala • info@aptusagency.com</p>
+              <a href="tel:0788300819" class="text-xs font-bold text-[#1860ec] hover:underline block mt-1">
+                Call 0788 300 819 →
+              </a>
+            </div>
+            <div class="aspect-[16/10] bg-neutral-100 overflow-hidden shadow-xs">
+              <img
+                src="/images/about.jpg"
+                alt="Aptus Studio Kampala"
+                class="w-full h-full object-cover"
+              />
+            </div>
+          </div>
+
+          <!-- Location 2 -->
+          <div class="space-y-4">
+            <div>
+              <h3 class="text-base font-bold text-neutral-950">Global Delivery</h3>
+              <p class="text-sm text-neutral-500">Serving clients across East Africa, Europe & North America</p>
+              <a href="https://calendly.com/aaptus/schedule" target="_blank" rel="noreferrer" class="text-xs font-bold text-[#1860ec] hover:underline block mt-1">
+                Book a virtual session →
+              </a>
+            </div>
+            <div class="aspect-[16/10] bg-neutral-100 overflow-hidden shadow-xs">
+              <img
+                src="/images/contact.jpeg"
+                alt="Global Workspace"
+                class="w-full h-full object-cover"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <Footer />
+  </body>
+</html>

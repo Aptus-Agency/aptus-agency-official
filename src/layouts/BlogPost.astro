@@ -5,80 +5,72 @@ import BaseHead from '../components/BaseHead.astro';
 import Footer from '../components/Footer.astro';
 import FormattedDate from '../components/FormattedDate.astro';
 import Header from '../components/Header.astro';
+import LetsTalkCTA from '../components/LetsTalkCTA.astro';
 
 type Props = CollectionEntry<'blog'>['data'];
 
 const { title, description, pubDate, updatedDate, heroImage } = Astro.props;
 ---
 
+<!doctype html>
 <html lang="en">
-	<head>
-		<BaseHead title={title} description={description} />
-		<style>
-			main {
-				width: calc(100% - 2em);
-				max-width: 100%;
-				margin: 0;
-			}
-			.hero-image {
-				width: 100%;
-			}
-			.hero-image img {
-				display: block;
-				margin: 0 auto;
-				border-radius: 12px;
-				box-shadow: var(--box-shadow);
-			}
-			.prose {
-				width: 720px;
-				max-width: calc(100% - 2em);
-				margin: auto;
-				padding: 1em;
-				color: rgb(var(--gray-dark));
-			}
-			.title {
-				margin-bottom: 1em;
-				padding: 1em 0;
-				text-align: center;
-				line-height: 1;
-			}
-			.title h1 {
-				margin: 0 0 0.5em 0;
-			}
-			.date {
-				margin-bottom: 0.5em;
-				color: rgb(var(--gray));
-			}
-			.last-updated-on {
-				font-style: italic;
-			}
-		</style>
-	</head>
+  <head>
+    <BaseHead title={`${title} - Aptus Agency`} description={description} />
+  </head>
 
-	<body>
-		<Header />
-		<main>
-			<article>
-				<div class="hero-image">
-					{heroImage && <Image width={1020} height={510} src={heroImage} alt="" />}
-				</div>
-				<div class="prose">
-					<div class="title">
-						<div class="date">
-							<FormattedDate date={pubDate} />
-							{updatedDate && (
-								<div class="last-updated-on">
-									Last updated on <FormattedDate date={updatedDate} />
-								</div>
-							)}
-						</div>
-						<h1>{title}</h1>
-						<hr />
-					</div>
-					<slot />
-				</div>
-			</article>
-		</main>
-		<Footer />
-	</body>
+  <body class="bg-white text-neutral-900">
+    <Header />
+
+    <!-- Article Header (Launch dark hero style) -->
+    <header class="bg-black text-white pt-40 pb-20 px-6 sm:px-12 lg:px-20 border-b border-neutral-900">
+      <div class="max-w-4xl mx-auto">
+        <nav class="flex items-center gap-2 text-xs font-bold uppercase tracking-wider mb-6">
+          <a href="/blog" class="text-[#1860ec] hover:underline">Insights</a>
+          <span class="text-neutral-500">›</span>
+          <span class="text-neutral-400">Article</span>
+        </nav>
+
+        <div class="text-xs font-semibold text-neutral-400 mb-4 flex items-center gap-2">
+          <FormattedDate date={pubDate} />
+          {updatedDate && (
+            <span>
+              (Updated <FormattedDate date={updatedDate} />)
+            </span>
+          )}
+        </div>
+
+        <h1 class="text-3xl sm:text-5xl md:text-6xl font-extrabold tracking-tight font-display leading-[1.15]">
+          {title}
+        </h1>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="py-16 sm:py-24 px-6 sm:px-12 lg:px-20 bg-white">
+      <article class="max-w-3xl mx-auto">
+        {heroImage && (
+          <div class="aspect-[16/9] w-full overflow-hidden mb-12 shadow-md">
+            <Image width={1020} height={510} src={heroImage} alt="" class="w-full h-full object-cover" />
+          </div>
+        )}
+
+        <div class="prose prose-lg max-w-none text-neutral-800 leading-relaxed space-y-6 text-base sm:text-lg">
+          <slot />
+        </div>
+
+        <!-- Back to blog link -->
+        <div class="mt-16 pt-8 border-t border-neutral-200">
+          <a href="/blog" class="inline-flex items-center gap-2 text-sm font-bold text-[#1860ec] hover:underline">
+            <span>← Back to all insights</span>
+          </a>
+        </div>
+      </article>
+    </main>
+
+    <!-- "Let's talk." CTA -->
+    <LetsTalkCTA />
+
+    <!-- Footer -->
+    <Footer />
+  </body>
 </html>

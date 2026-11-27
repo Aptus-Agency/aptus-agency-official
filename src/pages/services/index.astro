@@ -1,0 +1,141 @@
+---
+import BaseHead from '../../components/BaseHead.astro';
+import Header from '../../components/Header.astro';
+import Footer from '../../components/Footer.astro';
+import ServiceCards from '../../components/ServiceCards.astro';
+import LetsTalkCTA from '../../components/LetsTalkCTA.astro';
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <BaseHead
+      title="Services - Aptus Agency"
+      description="Create lasting value with strategic digital solutions. Full-stack web development, e-commerce, and mobile platforms."
+    />
+  </head>
+  <body class="bg-white text-neutral-900">
+    <Header />
+
+    <!-- Dark Hero (Launch style) -->
+    <section class="bg-black text-white pt-40 pb-20 px-6 sm:px-12 lg:px-20 border-b border-neutral-900">
+      <div class="max-w-7xl mx-auto">
+        <h1 class="text-4xl sm:text-6xl md:text-7xl font-extrabold tracking-tight font-display mb-8 max-w-4xl">
+          Create lasting value with strategic digital solutions.
+        </h1>
+      </div>
+    </section>
+
+    <!-- Graphic Banner (Launch style) -->
+    <div class="w-full bg-[#fbbf24] py-16 sm:py-24 px-6 sm:px-12 lg:px-20 flex items-center justify-center border-b border-neutral-200">
+      <div class="grid grid-cols-2 gap-4 max-w-md w-full">
+        <div class="h-28 sm:h-36 bg-cyan-200/90 rounded-sm shadow-md flex items-center justify-center font-black text-4xl text-cyan-900/40">
+          01
+        </div>
+        <div class="h-28 sm:h-36 bg-cyan-200/90 rounded-sm shadow-md flex items-center justify-center font-black text-4xl text-cyan-900/40">
+          02
+        </div>
+        <div class="h-28 sm:h-36 bg-cyan-200/90 rounded-sm shadow-md flex items-center justify-center font-black text-4xl text-cyan-900/40">
+          03
+        </div>
+        <div class="h-28 sm:h-36 bg-cyan-200/90 rounded-sm shadow-md flex items-center justify-center font-black text-4xl text-cyan-900/40">
+          04
+        </div>
+      </div>
+    </div>
+
+    <!-- Intro Statement -->
+    <section class="py-24 sm:py-36 px-6 sm:px-12 lg:px-20 bg-white">
+      <div class="max-w-4xl mx-auto text-center">
+        <h2 class="text-2xl sm:text-4xl md:text-5xl font-extrabold tracking-tight text-neutral-950 leading-[1.25] font-display">
+          Our expert teams develop experiences that turn ambitions into outcomes for growth-minded brands.
+        </h2>
+      </div>
+    </section>
+
+    <!-- Services Grid (Offset Black Cards) -->
+    <ServiceCards showTitle={false} />
+
+    <!-- "Values that drive us" (Warm Peach Background with 3 White Cards) -->
+    <section class="bg-[#fbf4ee] py-24 sm:py-32 px-6 sm:px-12 lg:px-20 border-y border-neutral-200">
+      <div class="max-w-7xl mx-auto">
+        <div class="mb-14">
+          <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-neutral-950 font-display">
+            Values that drive us
+          </h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <!-- Value 1 -->
+          <div class="bg-white p-8 sm:p-10 border border-neutral-200 shadow-xs flex flex-col justify-between">
+            <div class="w-12 h-12 bg-[#2563eb] text-white flex items-center justify-center rounded-none mb-8">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M8 7h12m0 0l-4-4m4 4l-4 4m0 6H4m0 0l4 4m-4-4l4-4" />
+              </svg>
+            </div>
+            <div>
+              <h3 class="text-xl sm:text-2xl font-bold text-neutral-950 mb-3">Holistic</h3>
+              <p class="text-sm sm:text-base text-neutral-600 leading-relaxed">
+                We connect strategy to delivery, providing capabilities that are full-stack and end-to-end from first prototype to live production.
+              </p>
+            </div>
+          </div>
+
+          <!-- Value 2 -->
+          <div class="bg-white p-8 sm:p-10 border border-neutral-200 shadow-xs flex flex-col justify-between">
+            <div class="w-12 h-12 bg-[#fbbf24] text-neutral-950 flex items-center justify-center rounded-none mb-8">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+              </svg>
+            </div>
+            <div>
+              <h3 class="text-xl sm:text-2xl font-bold text-neutral-950 mb-3">Honest</h3>
+              <p class="text-sm sm:text-base text-neutral-600 leading-relaxed">
+                True collaboration is built on a willingness to challenge and be challenged. We communicate transparently about what converts and what works.
+              </p>
+            </div>
+          </div>
+
+          <!-- Value 3 -->
+          <div class="bg-white p-8 sm:p-10 border border-neutral-200 shadow-xs flex flex-col justify-between">
+            <div class="w-12 h-12 bg-[#f43f5e] text-white flex items-center justify-center rounded-none mb-8">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
+              </svg>
+            </div>
+            <div>
+              <h3 class="text-xl sm:text-2xl font-bold text-neutral-950 mb-3">Curious</h3>
+              <p class="text-sm sm:text-base text-neutral-600 leading-relaxed">
+                We’re always asking questions to understand our clients’ goals and objectives to unlock new business value and unexpected revenue paths.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonial Quote Section (Launch style) -->
+    <section class="py-24 sm:py-36 px-6 sm:px-12 lg:px-20 bg-white">
+      <div class="max-w-4xl mx-auto text-center">
+        <blockquote class="text-2xl sm:text-3xl md:text-4xl font-extrabold tracking-tight text-neutral-950 leading-snug mb-10 font-display">
+          “Through the website modernization project with Aptus, the advertising has performed better, the pages have gotten faster, the user experience has improved, and our customer engagement has surged.”
+        </blockquote>
+        <div class="flex items-center justify-center gap-4">
+          <div class="w-12 h-12 rounded-full bg-neutral-900 text-white font-bold flex items-center justify-center text-sm">
+            CT
+          </div>
+          <div class="text-left">
+            <div class="font-bold text-neutral-900 text-sm">Champe Triumph</div>
+            <div class="text-xs text-neutral-500">Founder, Aptus Agency</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- "Let's talk." CTA -->
+    <LetsTalkCTA headline="Let’s talk." subhead="We start by listening — not selling." />
+
+    <!-- Footer -->
+    <Footer />
+  </body>
+</html>

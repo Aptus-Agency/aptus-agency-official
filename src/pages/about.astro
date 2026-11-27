@@ -1,63 +1,211 @@
 ---
-import AboutHeroImage from '../assets/blog-placeholder-about.jpg';
-import Layout from '../layouts/BlogPost.astro';
+import BaseHead from '../components/BaseHead.astro';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import LetsTalkCTA from '../components/LetsTalkCTA.astro';
+
+const teamMembers = [
+  {
+    name: "Champe Triumph",
+    role: "Founder & Strategic Director",
+    bgColor: "bg-[#fb7185]", // Coral Rose
+    tag: "Leadership",
+  },
+  {
+    name: "Engineering Team",
+    role: "Full-Stack Web & Mobile Architecture",
+    bgColor: "bg-[#3b82f6]", // Royal Blue
+    tag: "Development",
+  },
+  {
+    name: "Design Studio",
+    role: "UI/UX & Brand Interaction",
+    bgColor: "bg-[#fbbf24]", // Golden Amber
+    tag: "Design",
+  },
+  {
+    name: "Commerce Specialists",
+    role: "E-Commerce Strategy & Scaling",
+    bgColor: "bg-[#ec4899]", // Magenta
+    tag: "Commerce",
+  },
+  {
+    name: "Infrastructure & Security",
+    role: "SSL, Performance & Cloud DevOps",
+    bgColor: "bg-[#2563eb]", // Cobalt
+    tag: "Systems",
+  },
+  {
+    name: "Client Growth",
+    role: "SEO, Analytics & Optimization",
+    bgColor: "bg-[#f97316]", // Warm Orange
+    tag: "Analytics",
+  },
+];
 ---
 
-<Layout
-	title="About Me"
-	description="Lorem ipsum dolor sit amet"
-	pubDate={new Date('August 08 2021')}
-	heroImage={AboutHeroImage}
->
-	<p>
-		Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut
-		labore et dolore magna aliqua. Vitae ultricies leo integer malesuada nunc vel risus commodo
-		viverra. Adipiscing enim eu turpis egestas pretium. Euismod elementum nisi quis eleifend quam
-		adipiscing. In hac habitasse platea dictumst vestibulum. Sagittis purus sit amet volutpat. Netus
-		et malesuada fames ac turpis egestas. Eget magna fermentum iaculis eu non diam phasellus
-		vestibulum lorem. Varius sit amet mattis vulputate enim. Habitasse platea dictumst quisque
-		sagittis. Integer quis auctor elit sed vulputate mi. Dictumst quisque sagittis purus sit amet.
-	</p>
+<!doctype html>
+<html lang="en">
+  <head>
+    <BaseHead
+      title="About Us - Aptus Agency"
+      description="We are a team of talented designers, strategists and technologists crafting high-performing digital solutions."
+    />
+  </head>
+  <body class="bg-white text-neutral-900">
+    <Header />
 
-	<p>
-		Morbi tristique senectus et netus. Id semper risus in hendrerit gravida rutrum quisque non
-		tellus. Habitasse platea dictumst quisque sagittis purus sit amet. Tellus molestie nunc non
-		blandit massa. Cursus vitae congue mauris rhoncus. Accumsan tortor posuere ac ut. Fringilla urna
-		porttitor rhoncus dolor. Elit ullamcorper dignissim cras tincidunt lobortis. In cursus turpis
-		massa tincidunt dui ut ornare lectus. Integer feugiat scelerisque varius morbi enim nunc.
-		Bibendum neque egestas congue quisque egestas diam. Cras ornare arcu dui vivamus arcu felis
-		bibendum. Dignissim suspendisse in est ante in nibh mauris. Sed tempus urna et pharetra pharetra
-		massa massa ultricies mi.
-	</p>
+    <!-- Dark Hero (Launch style) -->
+    <section class="bg-black text-white pt-40 pb-20 px-6 sm:px-12 lg:px-20 border-b border-neutral-900">
+      <div class="max-w-7xl mx-auto">
+        <h1 class="text-4xl sm:text-6xl md:text-7xl font-extrabold tracking-tight font-display mb-8">
+          Let’s get to know each other.
+        </h1>
+      </div>
+    </section>
 
-	<p>
-		Mollis nunc sed id semper risus in. Convallis a cras semper auctor neque. Diam sit amet nisl
-		suscipit. Lacus viverra vitae congue eu consequat ac felis donec. Egestas integer eget aliquet
-		nibh praesent tristique magna sit amet. Eget magna fermentum iaculis eu non diam. In vitae
-		turpis massa sed elementum. Tristique et egestas quis ipsum suspendisse ultrices. Eget lorem
-		dolor sed viverra ipsum. Vel turpis nunc eget lorem dolor sed viverra. Posuere ac ut consequat
-		semper viverra nam. Laoreet suspendisse interdum consectetur libero id faucibus. Diam phasellus
-		vestibulum lorem sed risus ultricies tristique. Rhoncus dolor purus non enim praesent elementum
-		facilisis. Ultrices tincidunt arcu non sodales neque. Tempus egestas sed sed risus pretium quam
-		vulputate. Viverra suspendisse potenti nullam ac tortor vitae purus faucibus ornare. Fringilla
-		urna porttitor rhoncus dolor purus non. Amet dictum sit amet justo donec enim.
-	</p>
+    <!-- Large Team Image (Launch style) -->
+    <div class="w-full bg-neutral-950">
+      <div class="max-w-7xl mx-auto px-6 sm:px-12 lg:px-20 -mt-6">
+        <div class="relative aspect-[21/10] w-full overflow-hidden shadow-2xl">
+          <img
+            src="/images/team.jpg"
+            alt="Aptus Agency Team Collaborating"
+            class="w-full h-full object-cover filter brightness-95 contrast-110"
+          />
+        </div>
+      </div>
+    </div>
 
-	<p>
-		Mattis ullamcorper velit sed ullamcorper morbi tincidunt. Tortor posuere ac ut consequat semper
-		viverra. Tellus mauris a diam maecenas sed enim ut sem viverra. Venenatis urna cursus eget nunc
-		scelerisque viverra mauris in. Arcu ac tortor dignissim convallis aenean et tortor at. Curabitur
-		gravida arcu ac tortor dignissim convallis aenean et tortor. Egestas tellus rutrum tellus
-		pellentesque eu. Fusce ut placerat orci nulla pellentesque dignissim enim sit amet. Ut enim
-		blandit volutpat maecenas volutpat blandit aliquam etiam. Id donec ultrices tincidunt arcu. Id
-		cursus metus aliquam eleifend mi.
-	</p>
+    <!-- Statement Section -->
+    <section class="py-24 sm:py-36 px-6 sm:px-12 lg:px-20 bg-white">
+      <div class="max-w-4xl mx-auto text-center">
+        <p class="text-2xl sm:text-4xl md:text-5xl font-extrabold tracking-tight text-neutral-950 leading-[1.25] font-display">
+          We are a team of talented designers, strategists and technologists who partner with change agents to build consensus, design for people’s needs and get things done.
+        </p>
+      </div>
+    </section>
 
-	<p>
-		Tempus quam pellentesque nec nam aliquam sem. Risus at ultrices mi tempus imperdiet. Id porta
-		nibh venenatis cras sed felis eget velit. Ipsum a arcu cursus vitae. Facilisis magna etiam
-		tempor orci eu lobortis elementum. Tincidunt dui ut ornare lectus sit. Quisque non tellus orci
-		ac. Blandit libero volutpat sed cras. Nec tincidunt praesent semper feugiat nibh sed pulvinar
-		proin gravida. Egestas integer eget aliquet nibh praesent tristique magna.
-	</p>
-</Layout>
+    <!-- Team / Disciplines Section (Launch Warm Beige/Peach Background) -->
+    <section class="bg-[#fbf4ee] py-24 sm:py-32 px-6 sm:px-12 lg:px-20 border-y border-neutral-200">
+      <div class="max-w-7xl mx-auto">
+        <!-- Founder Quote Feature -->
+        <div class="mb-20 max-w-3xl mx-auto text-center">
+          <blockquote class="text-xl sm:text-2xl font-bold text-neutral-900 leading-snug mb-4">
+            “We Are Helping To Lead The Digital Charge; We Can Help You Build On Your Past Successes And Prepare For Your Great Future.”
+          </blockquote>
+          <cite class="not-italic text-sm font-semibold tracking-wider uppercase text-neutral-600">
+            — Champe Triumph, Founder
+          </cite>
+        </div>
+
+        <!-- Colorful Member / Capability Cards -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+          {teamMembers.map((member) => (
+            <div class="bg-white p-8 border border-neutral-200 shadow-xs flex flex-col justify-between group hover:border-neutral-400 transition">
+              <div class={`w-full aspect-[4/3] ${member.bgColor} mb-6 flex items-center justify-center relative overflow-hidden`}>
+                <div class="w-16 h-16 bg-white/20 backdrop-blur-xs rounded-full flex items-center justify-center text-white font-bold text-xl">
+                  {member.name.charAt(0)}
+                </div>
+                <span class="absolute bottom-3 right-3 text-xs font-bold uppercase tracking-wider text-white/80">
+                  {member.tag}
+                </span>
+              </div>
+              <div>
+                <h3 class="text-xl font-bold text-neutral-950 mb-1">{member.name}</h3>
+                <p class="text-sm text-neutral-500 font-medium">{member.role}</p>
+              </div>
+            </div>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    <!-- "Here's how we work" Section (Alternating 3-row layout) -->
+    <section class="py-24 sm:py-36 px-6 sm:px-12 lg:px-20 bg-white">
+      <div class="max-w-7xl mx-auto space-y-28 sm:space-y-36">
+        <!-- Section Intro -->
+        <div class="max-w-3xl">
+          <h2 class="text-2xl sm:text-4xl font-extrabold tracking-tight text-neutral-950 leading-tight font-display mb-6">
+            Great digital products come from incredible collaboration. In all our projects, we challenge each other to deliver more together than any one of us could on our own.
+          </h2>
+          <p class="text-base sm:text-lg text-neutral-600 font-medium">
+            Here’s how we work:
+          </p>
+        </div>
+
+        <!-- Row 1: Soulful -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-12 lg:gap-20 items-center">
+          <div class="order-2 md:order-1">
+            <span class="text-xs font-bold uppercase tracking-widest text-neutral-400 block mb-3">
+              Soulful
+            </span>
+            <h3 class="text-3xl sm:text-4xl font-extrabold text-neutral-950 font-display mb-6">
+              Working with passion
+            </h3>
+            <p class="text-neutral-600 text-base sm:text-lg leading-relaxed">
+              Empathy is our starting point. We’re always striving to appreciate our clients’ needs and their users’ needs. Our work is to make their businesses thrive, their interfaces intuitive, and their digital presence remarkable.
+            </p>
+          </div>
+          <div class="order-1 md:order-2 aspect-[4/3] bg-neutral-100 overflow-hidden shadow-sm">
+            <img
+              src="/images/planning.jpg"
+              alt="Strategic Planning"
+              class="w-full h-full object-cover"
+            />
+          </div>
+        </div>
+
+        <!-- Row 2: Evolving (Reversed) -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-12 lg:gap-20 items-center">
+          <div class="aspect-[4/3] bg-neutral-100 overflow-hidden shadow-sm">
+            <img
+              src="/images/code.jpg"
+              alt="Technology & Code"
+              class="w-full h-full object-cover"
+            />
+          </div>
+          <div>
+            <span class="text-xs font-bold uppercase tracking-widest text-neutral-400 block mb-3">
+              Evolving
+            </span>
+            <h3 class="text-3xl sm:text-4xl font-extrabold text-neutral-950 font-display mb-6">
+              Always ready for what’s next
+            </h3>
+            <p class="text-neutral-600 text-base sm:text-lg leading-relaxed">
+              Our hunger to learn drives us to discover powerful solutions to challenging problems. Technology is never static, and neither are we. We leverage modern frameworks, fast performance tools, and clean architectures.
+            </p>
+          </div>
+        </div>
+
+        <!-- Row 3: All in -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-12 lg:gap-20 items-center">
+          <div class="order-2 md:order-1">
+            <span class="text-xs font-bold uppercase tracking-widest text-neutral-400 block mb-3">
+              All in
+            </span>
+            <h3 class="text-3xl sm:text-4xl font-extrabold text-neutral-950 font-display mb-6">
+              Committed to collaboration
+            </h3>
+            <p class="text-neutral-600 text-base sm:text-lg leading-relaxed">
+              We’re partners for the long haul because we know that great digital products are based on proven trust. Our focus on outcomes ensures that we continuously ask the right questions, together.
+            </p>
+          </div>
+          <div class="order-1 md:order-2 aspect-[4/3] bg-neutral-100 overflow-hidden shadow-sm">
+            <img
+              src="/images/workman.jpg"
+              alt="Collaborative Execution"
+              class="w-full h-full object-cover"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- "Let's talk." CTA -->
+    <LetsTalkCTA headline="Let’s talk." subhead="We’re ready to work together to create incredible outcomes." />
+
+    <!-- Footer -->
+    <Footer />
+  </body>
+</html>
