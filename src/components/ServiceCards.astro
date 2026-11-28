@@ -4,9 +4,67 @@ interface Props {
 }
 
 const { showTitle = true } = Astro.props;
+
+const services = [
+  {
+    title: "Web & Mobile Development",
+    href: "/services/web-development",
+    icon: "M4 8V4h4M20 8V4h-4M4 16v4h4M20 16v4h-4",
+    normalDesc: "We craft beautiful, high-quality, custom-designed websites, responsive stores, and mobile experiences tailored to your business goals.",
+    hoverSubtitle: "Manage and drive digital solutions to scale",
+    bullets: [
+      "— Custom responsive websites & web apps",
+      "— Native & hybrid mobile experiences",
+      "— Conversion-focused user journeys",
+    ],
+    column: "left",
+  },
+  {
+    title: "E-Commerce Platforms",
+    href: "/services/e-commerce",
+    icon: "M8 4H4v16h4M16 4h4v16h-4",
+    normalDesc: "At the forefront of modern digital commerce: modern design, fast checkout flows, and data-driven storefronts built for conversion.",
+    hoverSubtitle: "Craft scalable storefronts for competitive growth",
+    bullets: [
+      "— High-conversion checkout & store architecture",
+      "— Platform migration & custom integrations",
+      "— Ongoing commerce managed services",
+    ],
+    column: "right",
+  },
+  {
+    title: "Custom Web Applications",
+    href: "/services/web-development",
+    icon: "M4 9h16M4 15h16M9 4v16M15 4v16",
+    normalDesc: "Scalable web-based systems, portal architectures, and tools designed to streamline operations and engage users.",
+    hoverSubtitle: "Deliver better digital experiences, faster",
+    bullets: [
+      "— Scalable database & API backends",
+      "— Customer portals & workflow automation",
+      "— High reliability and enterprise scalability",
+    ],
+    column: "left",
+  },
+  {
+    title: "Performance, SEO & Security",
+    href: "/services/web-development",
+    icon: "M5 19L19 5M19 5H9M19 5v10",
+    normalDesc: "SSL 256-bit encryption, Google search engine optimization, speed acceleration, and continuous managed support.",
+    hoverSubtitle: "Realize scalable foundations that support exceptional products",
+    bullets: [
+      "— 256-bit SSL encryption & security audits",
+      "— Technical SEO & Google Core Web Vitals",
+      "— Continuous uptime monitoring & updates",
+    ],
+    column: "right",
+  },
+];
+
+const leftColumnServices = services.filter((s) => s.column === "left");
+const rightColumnServices = services.filter((s) => s.column === "right");
 ---
 
-<section class="bg-white py-24 sm:py-32 px-6 sm:px-12 lg:px-20" id="services">
+<section class="bg-white py-24 sm:py-32 px-6 sm:px-12 lg:px-20 scroll-mt-24" id="services">
   <div class="max-w-7xl mx-auto">
     {showTitle && (
       <div class="mb-16">
@@ -19,88 +77,106 @@ const { showTitle = true } = Astro.props;
     <div class="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-12">
       <!-- Left Column -->
       <div class="space-y-8 lg:space-y-12">
-        <!-- Card 1 -->
-        <a
-          href="/services/web-development"
-          class="block bg-[#0c0c0c] text-white p-10 sm:p-12 hover:bg-black transition duration-300 border border-neutral-800 group shadow-xl"
-        >
-          <div class="mb-14">
-            <svg class="w-10 h-10 text-white group-hover:text-[#1860ec] transition" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
-              <path stroke-linecap="round" stroke-linejoin="round" d="M4 8V4h4M20 8V4h-4M4 16v4h4M20 16v4h-4" />
-            </svg>
-          </div>
-          <div>
-            <h3 class="text-2xl sm:text-3xl font-bold tracking-tight text-white mb-3 group-hover:text-neutral-100 transition">
-              Web & Mobile Development
-            </h3>
-            <p class="text-neutral-400 text-sm sm:text-base leading-relaxed">
-              We craft beautiful, high-quality, custom-designed websites, responsive stores, and mobile experiences tailored to your business goals.
-            </p>
-          </div>
-        </a>
+        {leftColumnServices.map((service) => (
+          <a
+            href={service.href}
+            class="relative overflow-hidden block bg-[#0c0c0c] text-white p-10 sm:p-12 border border-neutral-800 group shadow-xl transition-all duration-300 min-h-[400px] flex flex-col justify-between"
+          >
+            <!-- Resting State (Black Card) -->
+            <div class="flex flex-col justify-between h-full transition-opacity duration-300 group-hover:opacity-0">
+              <div class="mb-14">
+                <svg class="w-10 h-10 text-white" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d={service.icon} />
+                </svg>
+              </div>
+              <div>
+                <h3 class="text-2xl sm:text-4xl font-bold leading-snug font-display text-white mb-3">
+                  {service.title}
+                </h3>
+                <p class="text-neutral-400 text-lg leading-relaxed">
+                  {service.normalDesc}
+                </p>
+              </div>
+            </div>
 
-        <!-- Card 3 -->
-        <a
-          href="/services/web-development"
-          class="block bg-[#0c0c0c] text-white p-10 sm:p-12 hover:bg-black transition duration-300 border border-neutral-800 group shadow-xl"
-        >
-          <div class="mb-14">
-            <svg class="w-10 h-10 text-white group-hover:text-[#1860ec] transition" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
-              <path stroke-linecap="round" stroke-linejoin="round" d="M4 9h16M4 15h16M9 4v16M15 4v16" />
-            </svg>
-          </div>
-          <div>
-            <h3 class="text-2xl sm:text-3xl font-bold tracking-tight text-white mb-3 group-hover:text-neutral-100 transition">
-              Custom Web Applications
-            </h3>
-            <p class="text-neutral-400 text-sm sm:text-base leading-relaxed">
-              Scalable web-based systems, portal architectures, and tools designed to streamline operations and engage users.
-            </p>
-          </div>
-        </a>
+            <!-- Hover State (Launch Electric Blue Card) -->
+            <div class="absolute inset-0 bg-[#1860ec] text-white p-10 sm:p-12 flex flex-col justify-between opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none">
+              <!-- Top Content -->
+              <div>
+                <h3 class="text-2xl sm:text-4xl font-bold leading-tight font-display text-white mb-3">
+                  {service.title}
+                </h3>
+                <p class="text-base sm:text-xl font-medium text-white/90 leading-snug">
+                  {service.hoverSubtitle}
+                </p>
+              </div>
+
+              <!-- Bottom Content with Bullets & Arrow -->
+              <div class="flex items-end justify-between gap-4 pt-8 border-t border-white/20">
+                <ul class="space-y-2 text-sm sm:text-base font-medium text-white">
+                  {service.bullets.map((bullet) => (
+                    <li>{bullet}</li>
+                  ))}
+                </ul>
+                <div class="text-3xl sm:text-4xl font-light text-white transform group-hover:translate-x-1.5 transition-transform duration-300">
+                  →
+                </div>
+              </div>
+            </div>
+          </a>
+        ))}
       </div>
 
       <!-- Right Column (Offset down matching Launch style) -->
       <div class="space-y-8 lg:space-y-12 md:mt-20">
-        <!-- Card 2 -->
-        <a
-          href="/services/e-commerce"
-          class="block bg-[#0c0c0c] text-white p-10 sm:p-12 hover:bg-black transition duration-300 border border-neutral-800 group shadow-xl"
-        >
-          <div class="mb-14">
-            <svg class="w-10 h-10 text-white group-hover:text-[#1860ec] transition" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
-              <path stroke-linecap="round" stroke-linejoin="round" d="M8 4H4v16h4M16 4h4v16h-4" />
-            </svg>
-          </div>
-          <div>
-            <h3 class="text-2xl sm:text-3xl font-bold tracking-tight text-white mb-3 group-hover:text-neutral-100 transition">
-              E-Commerce Platforms
-            </h3>
-            <p class="text-neutral-400 text-sm sm:text-base leading-relaxed">
-              At the forefront of modern digital commerce: modern design, fast checkout flows, and data-driven storefronts built for conversion.
-            </p>
-          </div>
-        </a>
+        {rightColumnServices.map((service) => (
+          <a
+            href={service.href}
+            class="relative overflow-hidden block bg-[#0c0c0c] text-white p-10 sm:p-12 border border-neutral-800 group shadow-xl transition-all duration-300 min-h-[400px] flex flex-col justify-between"
+          >
+            <!-- Resting State (Black Card) -->
+            <div class="flex flex-col justify-between h-full transition-opacity duration-300 group-hover:opacity-0">
+              <div class="mb-14">
+                <svg class="w-10 h-10 text-white" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d={service.icon} />
+                </svg>
+              </div>
+              <div>
+                <h3 class="text-2xl sm:text-4xl font-bold leading-snug font-display text-white mb-3">
+                  {service.title}
+                </h3>
+                <p class="text-neutral-400 text-lg leading-relaxed">
+                  {service.normalDesc}
+                </p>
+              </div>
+            </div>
 
-        <!-- Card 4 -->
-        <a
-          href="/services/web-development"
-          class="block bg-[#0c0c0c] text-white p-10 sm:p-12 hover:bg-black transition duration-300 border border-neutral-800 group shadow-xl"
-        >
-          <div class="mb-14">
-            <svg class="w-10 h-10 text-white group-hover:text-[#1860ec] transition" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
-              <path stroke-linecap="round" stroke-linejoin="round" d="M5 19L19 5M19 5H9M19 5v10" />
-            </svg>
-          </div>
-          <div>
-            <h3 class="text-2xl sm:text-3xl font-bold tracking-tight text-white mb-3 group-hover:text-neutral-100 transition">
-              Performance, SEO & Security
-            </h3>
-            <p class="text-neutral-400 text-sm sm:text-base leading-relaxed">
-              SSL 256-bit encryption, Google search engine optimization, speed acceleration, and continuous managed support.
-            </p>
-          </div>
-        </a>
+            <!-- Hover State (Launch Electric Blue Card) -->
+            <div class="absolute inset-0 bg-[#1860ec] text-white p-10 sm:p-12 flex flex-col justify-between opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none">
+              <!-- Top Content -->
+              <div>
+                <h3 class="text-2xl sm:text-4xl font-bold leading-tight font-display text-white mb-3">
+                  {service.title}
+                </h3>
+                <p class="text-base sm:text-xl font-medium text-white/90 leading-snug">
+                  {service.hoverSubtitle}
+                </p>
+              </div>
+
+              <!-- Bottom Content with Bullets & Arrow -->
+              <div class="flex items-end justify-between gap-4 pt-8 border-t border-white/20">
+                <ul class="space-y-2 text-sm sm:text-base font-medium text-white">
+                  {service.bullets.map((bullet) => (
+                    <li>{bullet}</li>
+                  ))}
+                </ul>
+                <div class="text-3xl sm:text-4xl font-light text-white transform group-hover:translate-x-1.5 transition-transform duration-300">
+                  →
+                </div>
+              </div>
+            </div>
+          </a>
+        ))}
       </div>
     </div>
   </div>

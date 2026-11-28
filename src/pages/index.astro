@@ -56,7 +56,7 @@ import { SITE_DESCRIPTION, SITE_TITLE } from '../consts';
     </section>
 
     <!-- Featured Work ("The latest from Aptus") -->
-    <section class="pb-24 sm:pb-32 px-6 sm:px-12 lg:px-20 bg-white" id="work">
+    <section class="pb-28 sm:pb-36 lg:pb-48 px-6 sm:px-12 lg:px-20 bg-white scroll-mt-24" id="work">
       <div class="max-w-7xl mx-auto">
         <div class="mb-12">
           <h2 class="text-3xl sm:text-4xl font-extrabold tracking-tight text-neutral-950 font-display">
@@ -66,66 +66,66 @@ import { SITE_DESCRIPTION, SITE_TITLE } from '../consts';
 
         <div class="space-y-12">
           <!-- Hero Case Study Card -->
-          <a href="/services/e-commerce" class="group block">
-            <div class="relative aspect-[16/9] md:aspect-[21/10] w-full bg-neutral-900 overflow-hidden rounded-none shadow-md mb-6">
+          <a href="/services/web-development" class="group block">
+            <div class="relative aspect-[16/9] md:aspect-[21/10] w-full bg-neutral-100 overflow-hidden rounded-none shadow-md mb-6 border border-neutral-200/60">
               <img
-                src="/images/mrembo-home.png"
-                alt="Mrembo Mart E-Commerce"
+                src="/images/finance-saas.jpg"
+                alt="Verit property management"
                 class="w-full h-full object-cover object-top transition duration-700 ease-out group-hover:scale-102"
               />
-              <div class="absolute inset-0 bg-black/10 group-hover:bg-transparent transition duration-300"></div>
+              <div class="absolute inset-0 bg-black/5 group-hover:bg-transparent transition duration-300"></div>
             </div>
             <div class="max-w-3xl">
-              <span class="text-xs font-bold uppercase tracking-wider text-neutral-500 block mb-2">
-                E-Commerce Platform
+              <span class="text-md sm:text-xl font-bold uppercase tracking-wider text-neutral-500 block mb-2">
+                Proptech & SaaS Platform
               </span>
-              <h3 class="text-2xl sm:text-3xl font-extrabold text-neutral-950 group-hover:text-[#1860ec] transition leading-snug mb-2 font-display">
-                Elevating modern online commerce for Mrembo Mart
+              <h3 class="text-2xl sm:text-4xl font-bold text-neutral-950 group-hover:text-[#1860ec] transition leading-snug mb-2 font-display">
+                Modern Property Management SaaS Platform
               </h3>
-              <p class="text-neutral-600 text-sm sm:text-base leading-relaxed">
-                Building a robust, conversion-focused online shopping destination with seamless checkout and scalable infrastructure.
+              <p class="text-neutral-600 text-lg leading-relaxed">
+                Track payments, automate collections, and eliminate accounting errors with a powerful platform built for landlords and property management teams of any size.
               </p>
             </div>
           </a>
 
-          <!-- 2-Column Case Studies -->
-          <div class="grid grid-cols-1 md:grid-cols-2 gap-10 lg:gap-14 pt-6">
-            <!-- Project 1 -->
+          <!-- 2-Column Case Studies (Staggered/Skewed Layout matching Launch) -->
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-10 lg:gap-14 pt-8">
+            <!-- Project 1 (Left Column) -->
             <a href="/services/web-development" class="group block">
               <div class="relative aspect-[16/10] w-full bg-neutral-100 overflow-hidden mb-5 rounded-none shadow-sm">
                 <img
-                  src="/images/code.jpg"
+                  src="/images/project-man-desktop.jpg"
                   alt="Custom Web Development"
                   class="w-full h-full object-cover transition duration-700 ease-out group-hover:scale-102"
                 />
               </div>
-              <span class="text-xs font-bold uppercase tracking-wider text-neutral-500 block mb-2">
+              <span class="text-md sm:text-xl font-bold uppercase tracking-wider text-neutral-500 block mb-2">
                 Web Development
               </span>
-              <h3 class="text-xl sm:text-2xl font-bold text-neutral-950 group-hover:text-[#1860ec] transition leading-snug mb-2 font-display">
+              <h3 class="text-2xl sm:text-4xl font-bold text-neutral-950 group-hover:text-[#1860ec] transition leading-snug mb-2 font-display">
                 Custom web application & booking platform for Safe Tattoos
               </h3>
-              <p class="text-neutral-600 text-sm leading-relaxed">
+              <p class="text-neutral-600 text-lg leading-relaxed">
                 A modern digital showcase and streamlined appointment booking system built to elevate brand visibility.
               </p>
             </a>
 
-            <!-- Project 2 -->
-            <a href="/services/web-development" class="group block">
+            <!-- Project 2 (Right Column - Offset down halfway to match Launch design) -->
+            <a href="/services/web-development" class="group block md:mt-36 lg:mt-48">
               <div class="relative aspect-[16/10] w-full bg-neutral-100 overflow-hidden mb-5 rounded-none shadow-sm">
                 <img
-                  src="/images/workman.jpg"
+                  src="/images/project-man-warehouse.jpg"
                   alt="Enterprise Digital Platforms"
                   class="w-full h-full object-cover transition duration-700 ease-out group-hover:scale-102"
                 />
               </div>
-              <span class="text-xs font-bold uppercase tracking-wider text-neutral-500 block mb-2">
+              <span class="text-md sm:text-xl font-bold uppercase tracking-wider text-neutral-500 block mb-2">
                 Enterprise Solutions
               </span>
-              <h3 class="text-xl sm:text-2xl font-bold text-neutral-950 group-hover:text-[#1860ec] transition leading-snug mb-2 font-display">
+              <h3 class="text-2xl sm:text-4xl font-bold text-neutral-950 group-hover:text-[#1860ec] transition leading-snug mb-2 font-display">
                 Delivering high-performance digital tools for growing teams
               </h3>
-              <p class="text-neutral-600 text-sm leading-relaxed">
+              <p class="text-neutral-600 text-lg leading-relaxed">
                 Robust architectures, SSL encryption, and high-speed delivery powering business operations.
               </p>
             </a>
