@@ -14,7 +14,7 @@ const posts = (await getCollection('blog')).sort(
 const bannerColors = [
   { bg: 'bg-[#fbbf24]', tag: 'Web Architecture' },
   { bg: 'bg-[#f43f5e]', tag: 'E-Commerce' },
-  { bg: 'bg-[#2563eb]', tag: 'Design Systems' },
+  { bg: 'bg-[#64C4B5]', tag: 'Design Systems' },
   { bg: 'bg-[#10b981]', tag: 'Performance & SEO' },
   { bg: 'bg-[#8b5cf6]', tag: 'Mobile & Cloud' },
 ];
@@ -81,7 +81,7 @@ const bannerColors = [
                 </div>
 
                 <!-- Title -->
-                <h3 class="text-2xl sm:text-4xl font-bold font-display text-neutral-950 group-hover:text-[#1860ec] transition mb-3">
+                <h3 class="text-2xl sm:text-4xl font-bold font-display text-neutral-950 group-hover:text-[#64C4B5] transition mb-3">
                   {post.data.title}
                 </h3>
 
@@ -94,7 +94,7 @@ const bannerColors = [
 
                 <!-- Badge -->
                 <div class="flex items-center gap-2 mt-4 text-xs font-semibold text-neutral-700">
-                  <span class="w-5 h-5 rounded-full bg-[#1860ec] text-white flex items-center justify-center font-bold text-[10px]">
+                  <span class="w-5 h-5 rounded-full bg-[#64C4B5] text-neutral-950 flex items-center justify-center font-bold text-[10px]">
                     A
                   </span>
                   <span>Aptus Insights</span>
