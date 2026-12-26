@@ -1,0 +1,492 @@
+---
+import BaseHead from '../components/BaseHead.astro';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import LetsTalkCTA from '../components/LetsTalkCTA.astro';
+
+const METRICS = [
+  '1,200+ active rental units',
+  'UGX 4.8B+ rent tracked',
+  '98% on-time reconciliation',
+  '24/7 MoMo & Airtel collections',
+];
+
+const QUOTE = {
+  text: '“Verit completely transformed how we run our apartments. Tenants pay on time via Mobile Money, receipts go out automatically, and we finally see every shilling across our portfolio in real time.”',
+  author: 'Property Portfolio Director, Kampala',
+};
+
+const CAPABILITIES = [
+  'Product Strategy & Roadmap',
+  'Web & Mobile Engineering',
+  'Fintech & Payments Architecture',
+];
+
+const PRIMARY_GOALS = [
+  {
+    title: 'Automate rent collection & receipts',
+    description:
+      'Enable tenants to pay seamlessly with MTN Mobile Money and Airtel Money while issuing instant digital receipts and updating rent schedules automatically.',
+  },
+  {
+    title: 'Eliminate accounting errors & leakage',
+    description:
+      'Replace fragmented spreadsheets and paper ledgers with real-time arrears tracking, multi-currency balances, security-deposit bookkeeping, and audit-ready financial reports.',
+  },
+  {
+    title: 'Scale from one property to full agencies',
+    description:
+      'Support solo landlords and multi-client property management agencies alike with role-based team permissions, commissions, settlement terms, and automated tenant reminders.',
+  },
+];
+
+const BADGE_ROWS = [
+  [
+    { code: 'PAY-01', title: 'MTN MoMo' },
+    { code: 'PAY-02', title: 'Airtel Money' },
+    { code: 'REC-03', title: 'Digital Receipts' },
+    { code: 'FIN-04', title: 'Arrears Tracking' },
+    { code: 'DOC-05', title: 'Lease Contracts' },
+  ],
+  [
+    { code: 'DEP-06', title: 'Security Deposits' },
+    { code: 'AGY-07', title: 'Agency Portfolios' },
+    { code: 'COM-08', title: 'WhatsApp & SMS' },
+    { code: 'TAX-09', title: 'Tax Reporting' },
+    { code: 'OPS-10', title: 'Maintenance Tickets' },
+  ],
+  [
+    { code: 'FX-11', title: 'UGX & USD Ledgers' },
+    { code: 'APP-12', title: 'Tenant Mobile App' },
+    { code: 'REV-13', title: 'Commission Ledger' },
+    { code: 'IAM-14', title: 'Team Permissions' },
+    { code: 'EXP-15', title: 'Expense Tracking' },
+  ],
+];
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <BaseHead
+      title="Verit — Modern Property Management SaaS Platform | Aptus Agency"
+      description="Verit is a modern property management SaaS platform built by Aptus Agency for landlords and property management teams across Uganda and East Africa."
+    />
+  </head>
+  <body class="bg-white text-neutral-900">
+    <Header />
+
+    <section class="bg-[#0a0a0a] text-white pt-36 sm:pt-44 pb-24 sm:pb-32 px-6 sm:px-12 lg:px-20">
+      <div class="max-w-6xl mx-auto">
+        <nav aria-label="Breadcrumb" class="flex items-center gap-2.5 text-sm font-semibold mb-8">
+          <a href="/#work" class="text-[#64C4B5] hover:underline">Products</a>
+          <span class="text-neutral-500 text-xs">▸</span>
+          <span class="text-white">Verit</span>
+        </nav>
+
+        <h1 class="text-4xl sm:text-6xl md:text-7xl font-extrabold tracking-tight leading-[1.06] font-display max-w-4xl">
+          Putting property management on autopilot across East Africa
+        </h1>
+
+        <div class="border-t border-white/15 mt-14 pt-10 pb-12 flex flex-col sm:flex-row sm:items-start justify-between gap-8">
+          <div>
+            <img
+              src="/images/verit/verit-logo-white.svg"
+              alt="Verit"
+              class="h-10 sm:h-12 w-auto object-contain"
+            />
+          </div>
+          <ul class="space-y-1.5 text-sm sm:text-base text-neutral-300 font-medium sm:text-right">
+            {CAPABILITIES.map((item) => (
+              <li>{item}</li>
+            ))}
+          </ul>
+        </div>
+
+        <div class="relative aspect-[16/10] w-full bg-[#161616] overflow-hidden border border-white/10 shadow-2xl">
+          <img
+            src="/images/verit_saas.png"
+            alt="Verit property management platform overview"
+            class="w-full h-full object-cover object-top"
+          />
+        </div>
+
+        <div class="max-w-3xl mx-auto py-20 sm:py-28">
+          <p class="text-2xl sm:text-3xl md:text-[2.15rem] font-bold leading-[1.35] tracking-tight font-display text-white">
+            Managing rental properties across Uganda has long meant chasing Mobile Money screenshots, reconciling paper receipts, and guessing real arrears. Aptus Agency designed and engineered Verit, an end-to-end SaaS platform uniting a Landlord Portal, Agency Management Suite, and Tenant Mobile App into one effortless system.
+          </p>
+        </div>
+
+        <div>
+          <h2 class="text-lg sm:text-xl font-bold text-white mb-6 font-display">
+            Primary goals
+          </h2>
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            {PRIMARY_GOALS.map((goal) => (
+              <div class="bg-[#181818] border border-white/10 p-8 sm:p-9">
+                <h3 class="text-xl sm:text-2xl font-bold text-white font-display leading-snug mb-4">
+                  {goal.title}
+                </h3>
+                <p class="text-neutral-300 text-sm sm:text-base leading-relaxed">
+                  {goal.description}
+                </p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-20 sm:py-28 px-6 sm:px-12 lg:px-20 bg-white">
+      <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-6 sm:gap-8">
+        <div class="space-y-6 sm:space-y-8">
+          <div class="relative aspect-[4/5] bg-[#141414] overflow-hidden flex items-center justify-center p-8 sm:p-12">
+            <div class="w-[70%] max-w-[270px] rounded-[2.2rem] border-[7px] border-[#0a0a0a] bg-[#0a0a0a] shadow-2xl overflow-hidden">
+              <img
+                src="/images/verit/mobile-payments.png"
+                alt="Verit Mobile Money rent payment screen"
+                class="w-full h-auto block"
+              />
+            </div>
+          </div>
+          <div class="relative aspect-[16/10] bg-neutral-100 overflow-hidden">
+            <img
+              src="/images/project-man-desktop.jpg"
+              alt="Landlord reviewing portfolio analytics on desktop"
+              class="w-full h-full object-cover"
+            />
+          </div>
+        </div>
+
+        <div class="space-y-6 sm:space-y-8">
+          <div class="relative aspect-[16/10] bg-neutral-100 overflow-hidden border border-neutral-200/80">
+            <img
+              src="/images/verit/dashboard.png"
+              alt="Verit Landlord Portal dashboard"
+              class="w-full h-full object-cover object-left-top"
+            />
+          </div>
+          <div class="relative aspect-[4/5] bg-neutral-900 overflow-hidden">
+            <img
+              src="/images/workman.jpg"
+              alt="Property maintenance and operations management"
+              class="w-full h-full object-cover"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="bg-[#524768] py-20 sm:py-28 px-6 sm:px-12 lg:px-20 overflow-hidden">
+      <div class="max-w-5xl mx-auto grid grid-cols-1 sm:grid-cols-3 gap-8 lg:gap-12 items-center">
+        <div class="mx-auto w-full max-w-[260px] rounded-[2.2rem] border-[7px] border-[#141414] bg-[#141414] shadow-2xl overflow-hidden">
+          <img
+            src="/images/verit/mobile-dashboard.png"
+            alt="Verit Tenant App dashboard screen"
+            class="w-full h-auto block"
+          />
+        </div>
+        <div class="mx-auto w-full max-w-[260px] rounded-[2.2rem] border-[7px] border-[#141414] bg-[#141414] shadow-2xl overflow-hidden sm:-translate-y-3">
+          <img
+            src="/images/verit/mobile-payments.png"
+            alt="Verit Tenant App Mobile Money payments screen"
+            class="w-full h-auto block"
+          />
+        </div>
+        <div class="mx-auto w-full max-w-[260px] rounded-[2.2rem] border-[7px] border-[#141414] bg-[#141414] shadow-2xl overflow-hidden">
+          <img
+            src="/images/verit/mobile-overdue.png"
+            alt="Verit Tenant App balance and maintenance screen"
+            class="w-full h-auto block"
+          />
+        </div>
+      </div>
+    </section>
+
+    <section class="py-20 sm:py-28 px-6 sm:px-12 lg:px-20 bg-white">
+      <div class="max-w-6xl mx-auto">
+        {METRICS.map((metric, idx) => (
+          <div
+            class={`py-7 sm:py-10 ${
+              idx !== METRICS.length - 1 ? 'border-b border-neutral-200' : ''
+            }`}
+          >
+            <p class="text-3xl sm:text-5xl md:text-6xl font-extrabold tracking-tight text-neutral-950 font-display">
+              {metric}
+            </p>
+          </div>
+        ))}
+      </div>
+    </section>
+
+    <section class="py-12 sm:py-20 px-6 sm:px-12 lg:px-20 bg-white">
+      <div class="max-w-6xl mx-auto space-y-24 sm:space-y-32">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
+          <div class="lg:col-span-5 space-y-4">
+            <h2 class="text-2xl sm:text-3xl font-extrabold text-neutral-950 font-display tracking-tight">
+              Automated mobile money collections
+            </h2>
+            <p class="text-neutral-600 text-base sm:text-lg leading-relaxed">
+              Tenants pay rent directly from their phone using MTN Mobile Money or Airtel Money. Every transaction reconciles automatically against the lease schedule, clears arrears in real time, and sends a branded digital receipt—with zero manual follow-up.
+            </p>
+          </div>
+          <div class="lg:col-span-7 bg-[#f4f3ef] p-8 sm:p-12 flex flex-col sm:flex-row items-center justify-center gap-6">
+            <div class="w-48 sm:w-52 shrink-0 rounded-[2rem] border-[6px] border-[#141414] bg-[#141414] shadow-xl overflow-hidden">
+              <img
+                src="/images/verit/mobile-payments.png"
+                alt="MTN MoMo and Airtel Money payment interface"
+                class="w-full h-auto block"
+              />
+            </div>
+            <div class="w-full max-w-[230px] space-y-4">
+              <div class="bg-[#161616] text-white p-5 rounded-xl shadow-lg">
+                <span class="text-[11px] font-bold uppercase tracking-wider text-[#64C4B5] block mb-1">
+                  Instant Reconciliation
+                </span>
+                <p class="text-xl font-extrabold font-display">UGX 1,850,000</p>
+                <p class="text-xs text-neutral-400 mt-1">Unit A2 · Kira Heights · Paid via MTN MoMo</p>
+              </div>
+              <div class="bg-white p-4 rounded-xl shadow-md border border-neutral-200/80 space-y-2">
+                <div class="flex items-center justify-between text-xs font-semibold text-neutral-700">
+                  <span>MTN Mobile Money</span>
+                  <span class="text-emerald-600">Active</span>
+                </div>
+                <div class="flex items-center justify-between text-xs font-semibold text-neutral-700">
+                  <span>Airtel Money</span>
+                  <span class="text-emerald-600">Active</span>
+                </div>
+                <div class="flex items-center justify-between text-xs font-semibold text-neutral-700">
+                  <span>Auto-Receipting</span>
+                  <span class="text-emerald-600">Enabled</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
+          <div class="lg:col-span-7 order-2 lg:order-1 bg-[#f4f3ef] p-8 sm:p-12 space-y-5">
+            <div class="bg-white rounded-lg shadow-xl border border-neutral-200/80 overflow-hidden">
+              <img
+                src="/images/verit/dashboard.png"
+                alt="Verit revenue and occupancy analytics dashboard"
+                class="w-full h-auto block"
+              />
+            </div>
+            <div class="grid grid-cols-3 gap-3">
+              <div class="bg-white p-3.5 rounded-lg border border-neutral-200/70 shadow-sm">
+                <span class="text-[11px] font-semibold text-neutral-500 block">Currencies</span>
+                <span class="text-sm sm:text-base font-bold text-neutral-950 font-display">UGX &amp; USD</span>
+              </div>
+              <div class="bg-white p-3.5 rounded-lg border border-neutral-200/70 shadow-sm">
+                <span class="text-[11px] font-semibold text-neutral-500 block">Deposits</span>
+                <span class="text-sm sm:text-base font-bold text-neutral-950 font-display">Tracked</span>
+              </div>
+              <div class="bg-white p-3.5 rounded-lg border border-neutral-200/70 shadow-sm">
+                <span class="text-[11px] font-semibold text-neutral-500 block">Tax Reports</span>
+                <span class="text-sm sm:text-base font-bold text-neutral-950 font-display">Exportable</span>
+              </div>
+            </div>
+          </div>
+          <div class="lg:col-span-5 order-1 lg:order-2 space-y-4">
+            <h2 class="text-2xl sm:text-3xl font-extrabold text-neutral-950 font-display tracking-tight">
+              Portfolio-wide financial clarity
+            </h2>
+            <p class="text-neutral-600 text-base sm:text-lg leading-relaxed">
+              Monitor collected revenue, overdue balances, expenses, and unit occupancy from a single dashboard. Built-in multi-currency ledgers, security-deposit tracking, and structured rental tax reports give owners complete financial transparency.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-12 sm:py-16 bg-white">
+      <div class="w-full aspect-[16/9] sm:aspect-[21/9] max-h-[580px] overflow-hidden bg-neutral-900">
+        <img
+          src="/images/nakawa-business-park-verit-ug.jpg"
+          alt="Modern property financial operations"
+          class="w-full h-full object-cover"
+        />
+      </div>
+    </section>
+
+    <section class="py-20 sm:py-28 px-6 sm:px-12 lg:px-20 bg-white">
+      <div class="max-w-3xl mx-auto">
+        <blockquote class="text-2xl sm:text-4xl md:text-[2.6rem] font-extrabold tracking-tight leading-[1.2] text-neutral-950 font-display">
+          {QUOTE.text}
+        </blockquote>
+        <p class="mt-8 text-sm sm:text-base text-neutral-500 font-medium">
+          {QUOTE.author}
+        </p>
+      </div>
+    </section>
+
+    <section class="py-12 sm:py-20 px-6 sm:px-12 lg:px-20 bg-white">
+      <div class="max-w-6xl mx-auto space-y-24 sm:space-y-32">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
+          <div class="lg:col-span-5 space-y-4">
+            <h2 class="text-2xl sm:text-3xl font-extrabold text-neutral-950 font-display tracking-tight">
+              Built for landlords &amp; property agencies
+            </h2>
+            <p class="text-neutral-600 text-base sm:text-lg leading-relaxed">
+              Invite property managers with granular role-based permissions, organize client portfolios separately, configure per-property commission rates and settlement terms, and keep tenants informed over WhatsApp, SMS, or email.
+            </p>
+            <p class="text-neutral-600 text-base sm:text-lg leading-relaxed">
+              Every lease contract, rent adjustment, and unit transition stays versioned and auditable—so growing teams operate with institutional discipline.
+            </p>
+          </div>
+          <div class="lg:col-span-7 bg-[#f4f3ef] p-8 sm:p-12 space-y-5">
+            <div class="bg-white rounded-lg shadow-xl border border-neutral-200/80 overflow-hidden">
+              <img
+                src="/images/verit/dashboard-alt.png"
+                alt="Verit agency portfolio and property dashboard"
+                class="w-full h-auto block"
+              />
+            </div>
+            <div class="flex flex-wrap gap-2.5">
+              <span class="px-3.5 py-1.5 bg-[#524768] text-white text-xs font-bold rounded-full">
+                Multi-Portfolio Agencies
+              </span>
+              <span class="px-3.5 py-1.5 bg-white border border-neutral-200 text-neutral-800 text-xs font-bold rounded-full">
+                Role-Based Permissions
+              </span>
+              <span class="px-3.5 py-1.5 bg-white border border-neutral-200 text-neutral-800 text-xs font-bold rounded-full">
+                Commission Tracking
+              </span>
+              <span class="px-3.5 py-1.5 bg-white border border-neutral-200 text-neutral-800 text-xs font-bold rounded-full">
+                WhatsApp &amp; SMS Reminders
+              </span>
+            </div>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
+          <div class="lg:col-span-7 order-2 lg:order-1 bg-[#f4f3ef] p-8 sm:p-12 flex flex-col sm:flex-row items-center justify-center gap-6">
+            <div class="w-full max-w-[230px] space-y-4">
+              <div class="bg-white p-4 rounded-xl shadow-md border border-neutral-200/80">
+                <span class="text-[11px] font-bold uppercase tracking-wider text-[#524768] block mb-1">
+                  Tenant Self-Service
+                </span>
+                <p class="text-sm font-bold text-neutral-900">Clear balance &amp; due dates</p>
+                <p class="text-xs text-neutral-500 mt-1">
+                  Tenants always know what is due and what they have already paid.
+                </p>
+              </div>
+              <div class="bg-white p-4 rounded-xl shadow-md border border-neutral-200/80">
+                <span class="text-[11px] font-bold uppercase tracking-wider text-[#739ba4] block mb-1">
+                  Maintenance Requests
+                </span>
+                <p class="text-sm font-bold text-neutral-900">Report &amp; track issues</p>
+                <p class="text-xs text-neutral-500 mt-1">
+                  Log repairs straight from the app and follow resolution status live.
+                </p>
+              </div>
+            </div>
+            <div class="w-48 sm:w-52 shrink-0 rounded-[2rem] border-[6px] border-[#141414] bg-[#141414] shadow-xl overflow-hidden">
+              <img
+                src="/images/verit/mobile-dashboard.png"
+                alt="Verit Tenant Mobile App home screen"
+                class="w-full h-auto block"
+              />
+            </div>
+          </div>
+          <div class="lg:col-span-5 order-1 lg:order-2 space-y-4">
+            <h2 class="text-2xl sm:text-3xl font-extrabold text-neutral-950 font-display tracking-tight">
+              Effortless tenant self-service
+            </h2>
+            <p class="text-neutral-600 text-base sm:text-lg leading-relaxed">
+              The dedicated Verit Tenant Mobile App puts rent schedules, payment history, downloadable receipts, and maintenance requests in every tenant’s pocket—reducing support calls and building lasting trust between landlords and residents.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-16 sm:py-24 px-6 sm:px-12 lg:px-20 bg-white">
+      <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-6 sm:gap-8">
+        <div class="space-y-6 sm:space-y-8">
+          <div class="aspect-[4/5] bg-neutral-100 overflow-hidden">
+            <img
+              src="/images/planning.jpg"
+              alt="Aptus Agency product strategy and wireframing"
+              class="w-full h-full object-cover grayscale contrast-105"
+            />
+          </div>
+          <div class="aspect-[16/10] bg-neutral-100 overflow-hidden">
+            <img
+              src="/images/team.jpg"
+              alt="Aptus Agency engineering and design team"
+              class="w-full h-full object-cover grayscale contrast-105"
+            />
+          </div>
+        </div>
+        <div class="space-y-6 sm:space-y-8">
+          <div class="aspect-[16/10] bg-neutral-100 overflow-hidden">
+            <img
+              src="/images/desing.jpg"
+              alt="Interface design and prototyping for Verit"
+              class="w-full h-full object-cover grayscale contrast-105"
+            />
+          </div>
+          <div class="aspect-[4/5] bg-neutral-100 overflow-hidden">
+            <img
+              src="/images/code.jpg"
+              alt="Full-stack software engineering at Aptus Agency"
+              class="w-full h-full object-cover grayscale contrast-105"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="pt-10 pb-24 sm:pb-32 px-6 sm:px-12 lg:px-20 bg-white">
+      <div class="max-w-3xl mx-auto">
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-neutral-950 font-display tracking-tight mb-8">
+          Explore Verit yourself
+        </h2>
+        <div class="flex flex-wrap items-center gap-4">
+          <a
+            href="https://verit.tech"
+            target="_blank"
+            rel="noreferrer"
+            class="inline-flex items-center gap-2.5 px-7 py-4 bg-[#141414] text-white text-sm sm:text-base font-bold hover:bg-[#524768] transition group"
+          >
+            <span>Visit verit.tech</span>
+            <span class="transform group-hover:translate-x-1 transition-transform">→</span>
+          </a>
+          <a
+            href="/contact"
+            class="inline-flex items-center gap-2.5 px-7 py-4 bg-[#64C4B5] text-neutral-950 text-sm sm:text-base font-bold hover:bg-[#52b3a4] transition"
+          >
+            <span>Book a Demo</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="bg-[#fbf4ee] py-20 sm:py-28 px-6 sm:px-12 lg:px-20 border-t border-neutral-200/70">
+      <div class="max-w-3xl mx-auto">
+        <span class="inline-block text-xs font-extrabold uppercase tracking-widest text-neutral-950 bg-white border border-neutral-200 px-3 py-1.5 mb-6">
+          Web Development
+        </span>
+        <h2 class="text-2xl sm:text-4xl font-extrabold text-neutral-950 font-display tracking-tight leading-tight mb-6">
+          Custom web application &amp; booking platform for Safe Tattoos
+        </h2>
+        <a
+          href="/services/web-development"
+          class="inline-flex items-center gap-2 text-base sm:text-lg font-bold text-[#2b8a7c] hover:text-neutral-950 transition group"
+        >
+          <span>Next project</span>
+          <span class="transform group-hover:translate-x-1.5 transition-transform">→</span>
+        </a>
+      </div>
+    </section>
+
+    <LetsTalkCTA
+      headline="Let’s talk."
+      subhead="Your organization. Your users. Your goals. We’re listening."
+    />
+
+    <Footer />
+  </body>
+</html>
